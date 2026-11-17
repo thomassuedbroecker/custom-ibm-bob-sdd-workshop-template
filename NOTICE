@@ -1,0 +1,21 @@
+IBM Bob Spec-Driven Development (SDD) Workshop: Template Repository
+Copyright 2026 Thomas Südbröcker
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains the workshop guide, seed prompts, Bob workspace
+configuration (custom "sdd" mode, settings), a lifecycle hook
+(export-task-history.mjs), and the "sdd-*" and "ai-regulatory-compliance"
+skills. The skills and the custom mode come from the Apache-2.0 licensed
+repository review_and_sdd_custom_ibm_bob_configuration_template; the hook
+comes from the Apache-2.0 licensed custom-ibm-bob-intro-workshop-template.
+Both repositories have the same author.
+
+IBM Bob, Bob Shell and the IBM Bob documentation are IBM products and content.
+They are not part of this repository and are not covered by this license.
+
+Third-party components that the labs use or that IBM Bob generates code
+against (Python, Flask, pytest, Docker Engine, Docker Desktop, Docker Hub
+base images, Node.js and others) are installed or downloaded by the user under
+their own licenses. See the section "Third-party components and references"
+in README.md.
