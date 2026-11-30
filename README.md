@@ -10,6 +10,12 @@ A hands-on workshop and demonstration template repository for **Spec-Driven Deve
 
 The application ("Hello World" web page in a container) is intentionally trivial, so you can focus on the **SDD structure, specification lifecycle, traceability matrix, and AI regulatory compliance workflow** instead of domain logic. No MCP server is needed.
 
+### 🎬 Video
+
+Watch the video on YouTube for an additional walkthrough:
+
+[![Watch the video on YouTube](https://img.youtube.com/vi/3-VWSwpkjFM/hqdefault.jpg)](https://youtu.be/3-VWSwpkjFM)
+
 ---
 
 ## ⚠️ Disclaimer
